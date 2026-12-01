@@ -6,7 +6,7 @@ export default function LogoMark({ className = "h-11 w-11" }: { className?: stri
       aria-hidden
       className={`block shrink-0 rounded-xl bg-navy-900 bg-no-repeat shadow-lg shadow-black/30 ${className}`}
       style={{
-        backgroundImage: "url(/logo.svg)",
+        backgroundImage: "url(/logo.png)",
         backgroundSize: "contain",
         backgroundPosition: "center",
       }}

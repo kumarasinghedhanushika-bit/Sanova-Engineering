@@ -9,6 +9,9 @@ const montserrat = Montserrat({ subsets: ["latin"], weight: ["600", "700", "800"
 export const metadata: Metadata = {
   title: `${site.name} — ${site.tagline}`,
   description: site.description,
+  icons: {
+    icon: "/logo.png",
+  },
    verification: {
     google: "JCW-pfBr6MkyDIgwvMvkxxYa9cTk5It9P6N6AvzF0nU",
   },

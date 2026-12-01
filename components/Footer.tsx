@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <div className="inline-block rounded-2xl border border-fg/10 bg-white p-2 shadow-xl shadow-black/10 dark:shadow-black/30">
-              <Image src="/logo.svg" alt={`${site.name} logo`} width={112} height={112} className="h-28 w-28" />
+              <Image src="/logo.png" alt={`${site.name} logo`} width={112} height={112} className="h-28 w-28" />
             </div>
             <p className="mt-5 max-w-xs text-fg/50">{site.tagline}.</p>
             <motion.a
