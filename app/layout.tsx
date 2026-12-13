@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     icon: "/logo.png",
   },
   verification: {
-    google: "eEluDkJiXPe-zDos-ilayRbSrOKo6tAXlP_Z5-EE5A",
+    google: "_eEluDkJiXPe-zDos-ilayRbSrOKo6tAXlP_Z5-EE5A",
   },
   keywords: seo.keywords,
   applicationName: site.name,
