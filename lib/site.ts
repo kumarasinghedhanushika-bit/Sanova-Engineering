@@ -7,17 +7,17 @@ export type Service = { title: string; description: string; icon: LucideIcon };
 export type Sector = { title: string; text: string; icon: LucideIcon };
 
 export const site = {
-  name: "Sanova Engineering",
+  name: "Sanova-Engineering",
   shortName: "SANOVA",
   tagline: "Electrical engineering you can trust",
   // Hero headline, one word per item. The last word gets the glowing gradient.
   headline: ["Engineering", "power", "you", "can", "trust."],
   description:
-    "From new installations to panel boards and solar systems, Sanova Engineering delivers safe, efficient and reliable electrical solutions for homes, businesses and industry.",
+    "From new installations to panel boards and solar systems, Sanova-Engineering delivers safe, efficient and reliable electrical solutions for homes, businesses and industry.",
   heroBadges: ["Safety first", "Quality workmanship"],
 
   about:
-    "Sanova Engineering is built on one simple belief: electrical work should be done right the first time. Our team combines technical skill, careful planning and strict safety standards to deliver installations that keep your home, business and facility running reliably for years to come.",
+    "Sanova-Engineering is built on one simple belief: electrical work should be done right the first time. Our team combines technical skill, careful planning and strict safety standards to deliver installations that keep your home, business and facility running reliably for years to come.",
 
   sectors: [
     { title: "Residential", text: "Homes, apartments and villas — new wiring, upgrades and repairs.", icon: House },

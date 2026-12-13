@@ -1,10 +1,10 @@
 // Change this to your real domain (no trailing slash)
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://YOUR-DOMAIN.com";
+export const siteUrl =  "https://sanova-engineering.com/";
 
 export const seo = {
-  title: "Sanova Engineering | Electrical Contractors in Sri Lanka",
+  title: "Sanova-Engineering | Electrical Contractors in Sri Lanka",
   description:
-    "Sanova Engineering provides electrical installations, wiring & rewiring, panel boards, solar power systems, earthing and lightning protection, and maintenance for homes, businesses and industry in Sri Lanka.",
+    "Sanova-Engineering provides electrical installations, wiring & rewiring, panel boards, solar power systems, earthing and lightning protection, and maintenance for homes, businesses and industry in Sri Lanka.",
   keywords: [
     "electrical contractor Sri Lanka",
     "electrical installation Sri Lanka",
